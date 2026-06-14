@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react'
 import MenuCard from '../components/MenuCard'
-
-const API = 'http://localhost:8000'
+import API from '../config'
 
 const CATEGORY_INFO = {
   All:      { emoji: '🍽', color: '#5C3317' },

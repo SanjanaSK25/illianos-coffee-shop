@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import { useCart } from '../context/CartContext'
 import { useNavigate } from 'react-router-dom'
-
-const API = 'http://localhost:8000'
+import API from '../config'
 
 export default function OrderModal({ onClose, onSuccess }) {
   const { items, totalPrice, clearCart } = useCart()
